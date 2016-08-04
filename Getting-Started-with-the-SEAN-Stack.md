@@ -6,7 +6,7 @@
 * NPM
 
 ## Install [Yeoman](http://yeoman.io/) and run the SEAN generator
-    $  npm install -g yo
+    $ npm install -g yo
     $ yo seanjs
 
 Follow the generator's prompts to create a base app. It will offer to go ahead and set up the database and redis server for you, but I have been unable to get this to work. To run the project on localhost, type:
@@ -42,10 +42,10 @@ The project files are divided up into modules--core includes the homepage and ot
 
 To run the project in production mode:
 
-    grunt prod
+    $ grunt prod
 
 ## Troubleshooting Issues
 
 If you are receiving a sequelize connection error, make sure your redis server is running. To initialize a local redis-server if you already have redis installed, open a terminal and type:
 
-    redis-server
+    $ redis-server
