@@ -55,3 +55,7 @@ To run the project in production mode:
 If you are receiving a sequelize connection error, make sure your redis server is running. To initialize a local redis-server if you already have redis installed, open a terminal and type:
 
     $ redis-server
+
+## Notes on the SEAN generator
+
+The SEAN generator we used for Gametrunk allowed us to rapidly prototype our app. Also, it gave us a built-in user authentication system with passport already configured for us. However, the project structure the generator creates is extremely large and complex. For this reason, it might be worth looking for a simpler, lighter-weight method of generating the stack.
