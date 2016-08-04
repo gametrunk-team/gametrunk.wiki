@@ -38,7 +38,13 @@ Edit development.js, production.js, etc., in the config/env folder to configure 
        └── tests
            └── client
 
-The project files are divided up into modules--core includes the homepage and other error pages. 'users' includes the login/authentication views and controllers. Inside each module are client and server folders. The client folder holds 1) routing info in the config folder, 2) controllers, 3) html files in the views folder, and 4) the services, directives, and scss folders with their respective information. The server folder is structure in a similar fashion. The css folder is dynamically generated from the scss file.
+The project files are divided up into modules. **core** includes the homepage and other error pages. **users** includes the login/authentication views and controllers. Inside each module are client and server folders. The client folder contains:
+1) routing info in the config folder
+2) controllers
+3) html files in the views folder
+4) the services, directives, and scss folders with their respective information.
+
+The server folder is structure in a similar fashion. The css folder is dynamically generated from the scss file.
 
 To run the project in production mode:
 
