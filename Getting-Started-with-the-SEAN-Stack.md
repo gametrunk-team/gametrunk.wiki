@@ -1,0 +1,43 @@
+## Begin by installing these prerequisites:
+* PostgreSQL 9.4 or MySQL, MariaDB, SQLite and MSSQL (Depending on your project but SEAN.JS defaults to PostgreSQL 9.4)
+  * start PostgreSQL on your local machine and go ahead and initialize a database for your dev environment to connect to
+* Redis Server
+* Node.js
+* NPM
+
+## Install [Yeoman](http://yeoman.io/) and run the SEAN generator
+    $  npm install -g yo
+    $ yo seanjs
+
+Follow the generator's prompts to create a base app. It will offer to go ahead and set up the database and redis server for you, but I have been unable to get this to work. To run the project on localhost, type:
+
+    $ grunt
+
+edit development.js, production.js, etc., in the config/env folder to configure database and redis connections for your different environments.
+
+## Project Structure
+
+    core
+       ├── client
+       │   ├── app
+       │   ├── config
+       │   ├── controllers
+       │   ├── css
+       │   ├── directives
+       │   ├── img
+       │   ├── scss
+       │   ├── services
+       │   └── views
+       ├── server
+       │   ├── controllers
+       │   ├── routes
+       │   ├── templates
+       │   └── views
+       └── tests
+           └── client
+
+The project files are divided up into modules--core includes the homepage and other error pages. 'users' includes the login/authentication views and controllers. Inside each module are client and server folders. The client folder holds 1) routing info in the config folder, 2) controllers, 3) html files in the views folder, and 4) the services, directives, and scss folders with their respective information. The server folder is structure in a similar fashion. The css folder is dynamically generated from the scss file.
+
+To run the project in production mode:
+
+    grunt prod
