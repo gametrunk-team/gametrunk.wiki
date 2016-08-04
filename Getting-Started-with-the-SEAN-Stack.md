@@ -13,7 +13,9 @@ Follow the generator's prompts to create a base app. It will offer to go ahead a
 
     $ grunt
 
-edit development.js, production.js, etc., in the config/env folder to configure database and redis connections for your different environments.
+The burner page should now be running at localhost:3000
+
+Edit development.js, production.js, etc., in the config/env folder to configure database and redis connections for your different environments.
 
 ## Project Structure
 
@@ -41,3 +43,9 @@ The project files are divided up into modules--core includes the homepage and ot
 To run the project in production mode:
 
     grunt prod
+
+## Troubleshooting Issues
+
+If you are receiving a sequelize connection error, make sure your redis server is running. To initialize a local redis-server if you already have redis installed, open a terminal and type:
+
+    redis-server
