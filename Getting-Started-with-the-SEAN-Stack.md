@@ -56,6 +56,8 @@ If you are receiving a sequelize connection error, make sure your redis server i
 
     $ redis-server
 
+If grunt has issues connecting to your PostgreSQL database or Redis server, check the config files for your project to ensure the project is not defaulting to localhost parameters if your database/server is configured differently.
+
 ## Notes on the SEAN generator
 
 The SEAN generator we used for Gametrunk allowed us to rapidly prototype our app. Also, it gave us a built-in user authentication system with passport already configured for us. However, the project structure the generator creates is extremely large and complex. For this reason, it might be worth looking for a simpler, lighter-weight method of generating the stack.
