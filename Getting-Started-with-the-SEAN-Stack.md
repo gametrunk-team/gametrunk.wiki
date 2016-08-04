@@ -39,10 +39,11 @@ Edit development.js, production.js, etc., in the config/env folder to configure 
            └── client
 
 The project files are divided up into modules. **core** includes the homepage and other error pages. **users** includes the login/authentication views and controllers. Inside each module are client and server folders. The client folder contains:
-1) routing info in the config folder
-2) controllers
-3) html files in the views folder
-4) the services, directives, and scss folders with their respective information.
+
+1. routing info in the config folder
+2. controllers
+3. html files in the views folder
+4. the services, directives, and scss folders with their respective information.
 
 The server folder is structure in a similar fashion. The css folder is dynamically generated from the scss file.
 
