@@ -4,5 +4,9 @@ Cool rules about Gametrunk
 
 For a challenge to be ranked, the players must be within three positions of one another. The exception is when transitioning from one circuit to another. In this case, only the player at the bottom of the next circuit may be challenged.
 
+When a person of worse rank beats a person with a better rank in a ranked challenge, the winner takes the losers place, the loser moves down one rank, and everyone else is shifted down accordingly.
+
+If the better-ranked player wins, of course, there is no change.
+
 ### Creating a Challenge
 If your challenge is between two people who may not technically play each other according to ranking rules, you may still play the challenge and add results, but this challenge will not affect rankings. It will, however, count toward your games played and win/loss ratio.
